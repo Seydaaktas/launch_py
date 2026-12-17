@@ -1,0 +1,25 @@
+# Bonus: Iki kaplumbaga dugumleri icin YAML parametre yapilandirmasi
+
+/kt1/turtlesim:
+  ros__parameters:
+    background_r: 69
+    background_g: 86
+    background_b: 255
+
+/kt1/daire_param:
+  ros__parameters:
+    hiz: 2.0
+    acisal_hiz: 1.0
+    frekans: 10.0
+
+/kt2/turtlesim:
+  ros__parameters:
+    background_r: 38
+    background_g: 132
+    background_b: 148
+
+/kt2/daire_param:
+  ros__parameters:
+    hiz: 1.2
+    acisal_hiz: -1.2
+    frekans: 10.0
